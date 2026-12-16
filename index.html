@@ -1,0 +1,1794 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jubily Industries | Embrace Innovation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+:root {
+    --navy:#071F70;
+    --dark:#061746;
+    --red:#C8102E;
+    --white:#fff;
+    --light:#f5f7fb;
+    --text:#667085;
+    --border:#e7eaf0;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+    scroll-padding-top:90px;
+}
+
+body {
+    font-family:'DM Sans',sans-serif;
+    color:var(--dark);
+    overflow-x:hidden;
+    background:white;
+}
+
+a {
+    text-decoration:none;
+    color:inherit;
+}
+
+.container {
+    width:86%;
+    max-width:1250px;
+    margin:auto;
+}
+
+/* HEADER */
+
+header {
+    width:100%;
+    height:88px;
+    background:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 7%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 25px rgba(0,0,0,.055);
+}
+
+.logo img {
+    width:205px;
+    height:72px;
+    object-fit:contain;
+    display:block;
+}
+
+.navbar {
+    display:flex;
+    align-items:center;
+    gap:32px;
+}
+
+.navbar a {
+    font-size:14px;
+    font-weight:700;
+    color:var(--dark);
+    transition:.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color:var(--red);
+}
+
+.navbar .nav-btn {
+    background:var(--red);
+    color:white;
+    padding:14px 23px;
+    border-radius:4px;
+}
+
+.navbar .nav-btn:hover {
+    background:var(--navy);
+}
+
+.menu-btn {
+    display:none;
+    background:none;
+    border:none;
+    font-size:25px;
+    color:var(--navy);
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+    position:relative;
+    min-height:640px;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(90deg,rgba(5,20,59,.97),rgba(5,20,59,.78),rgba(5,20,59,.25)),
+    url('https://i.pinimg.com/736x/7b/65/c6/7b65c6cc8f386ae83f8845060619aa39.jpg');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content {
+    width:86%;
+    max-width:1250px;
+    margin:auto;
+    color:white;
+    animation:slideUp .9s ease;
+}
+
+.hero-text {
+    max-width:680px;
+}
+
+.eyebrow {
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    color:#ff647d;
+    font-size:13px;
+    font-weight:800;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin-bottom:23px;
+}
+
+.eyebrow::before {
+    content:"";
+    width:35px;
+    height:2px;
+    background:var(--red);
+}
+
+.hero h1 {
+    font-family:'Montserrat',sans-serif;
+    font-size:clamp(42px,5.5vw,68px);
+    line-height:1.16;
+    font-weight:800;
+    margin-bottom:24px;
+}
+
+.hero h1 span {
+    color:#ff647d;
+}
+
+.hero p {
+    max-width:560px;
+    color:#d8dfed;
+    font-size:16px;
+    line-height:1.9;
+    margin-bottom:34px;
+}
+
+.hero-buttons {
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:15px 25px;
+    font-size:14px;
+    font-weight:700;
+    border-radius:4px;
+    transition:.3s;
+}
+
+.btn-primary {
+    background:var(--red);
+    color:white;
+}
+
+.btn-primary:hover {
+    background:white;
+    color:var(--navy);
+    transform:translateY(-3px);
+}
+
+.btn-light {
+    border:1px solid rgba(255,255,255,.7);
+    color:white;
+}
+
+.btn-light:hover {
+    background:white;
+    color:var(--navy);
+}
+
+/* INTRO */
+
+.intro-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    border-bottom:1px solid var(--border);
+}
+
+.intro-item {
+    display:flex;
+    align-items:center;
+    gap:17px;
+    padding:32px 30px;
+    border-right:1px solid var(--border);
+}
+
+.intro-item:first-child {
+    padding-left:0;
+}
+
+.intro-item:last-child {
+    border:none;
+}
+
+.intro-icon {
+    width:49px;
+    height:49px;
+    min-width:49px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#fcecef;
+    color:var(--red);
+    font-size:20px;
+    border-radius:5px;
+}
+
+.intro-item h3 {
+    font-size:16px;
+    margin-bottom:5px;
+}
+
+.intro-item p {
+    color:var(--text);
+    font-size:13px;
+    line-height:1.6;
+}
+
+/* COMMON */
+
+.section-label {
+    color:var(--red);
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+.section-title {
+    font-family:'Montserrat',sans-serif;
+    font-size:clamp(30px,3.5vw,43px);
+    line-height:1.25;
+    color:var(--navy);
+    margin-bottom:18px;
+}
+
+.section-description {
+    color:var(--text);
+    font-size:15px;
+    line-height:1.9;
+}
+
+.section-header {
+    text-align:center;
+    max-width:670px;
+    margin:0 auto 50px;
+}
+
+/* ABOUT */
+
+.about {
+    padding:100px 0;
+}
+
+.about-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:80px;
+}
+
+.about-image {
+    position:relative;
+    padding:0 30px 30px 0;
+}
+
+.about-image img {
+    width:100%;
+    height:460px;
+    object-fit:cover;
+    display:block;
+    border-radius:5px;
+}
+
+.about-image::after {
+    content:"";
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:65%;
+    height:65%;
+    border-right:7px solid var(--red);
+    border-bottom:7px solid var(--red);
+    z-index:-1;
+}
+
+.about-content .section-description {
+    margin-bottom:18px;
+}
+
+.about-points {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:17px;
+    margin:28px 0 32px;
+}
+
+.about-point {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+    font-weight:700;
+}
+
+.about-point i {
+    color:var(--red);
+}
+
+/* PROJECTS */
+
+.projects {
+    padding:100px 0;
+    background:var(--light);
+}
+
+.project-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.project-card {
+    position:relative;
+    height:330px;
+    overflow:hidden;
+    border-radius:5px;
+    background:#ddd;
+    cursor:pointer;
+}
+
+.project-card img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform .6s;
+}
+
+.project-card:hover img {
+    transform:scale(1.09);
+}
+
+.project-overlay {
+    position:absolute;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    padding:28px;
+    background:linear-gradient(transparent 30%,rgba(3,16,47,.92));
+    color:white;
+    transition:.3s;
+}
+
+.project-overlay span {
+    color:#ff7187;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:9px;
+}
+
+.project-overlay h3 {
+    font-family:'Montserrat',sans-serif;
+    font-size:20px;
+    margin-bottom:8px;
+}
+
+.project-overlay p {
+    font-size:13px;
+    color:#d8dfed;
+    line-height:1.6;
+}
+
+.project-arrow {
+    position:absolute;
+    right:25px;
+    top:25px;
+    width:40px;
+    height:40px;
+    background:var(--red);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    opacity:0;
+    transform:translateY(10px);
+    transition:.3s;
+}
+
+.project-card:hover .project-arrow {
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* PRODUCTS */
+
+.products {
+    padding:100px 0;
+    background:white;
+}
+
+.product-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.product-card {
+    background:white;
+    border:1px solid var(--border);
+    border-radius:5px;
+    overflow:hidden;
+    transition:.35s;
+}
+
+.product-card:hover {
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(7,31,112,.10);
+}
+
+/* .product-image {
+    height:250px;
+    overflow:hidden;
+    background:#f2f4f8;
+}
+
+.product-image img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+} */
+
+.product-image {
+    height:180px;
+    width:100%;
+    overflow:hidden;
+    background:#f2f4f8;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:15px;
+}
+
+.product-image img {
+    width:80%;
+    height:106%;
+    object-fit:contain;
+    transition:.5s;
+}
+
+.product-card:hover .product-image img {
+    transform:scale(1.07);
+}
+
+.product-info {
+    padding:25px;
+}
+
+.product-info span {
+    color:var(--red);
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+}
+
+.product-info h3 {
+    color:var(--navy);
+    font-size:19px;
+    margin:10px 0;
+}
+
+.product-info p {
+    font-size:13px;
+    color:var(--text);
+    line-height:1.8;
+}
+
+.product-link {
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    margin-top:18px;
+    font-size:13px;
+    font-weight:800;
+    color:var(--red);
+    transition:.3s;
+}
+
+.product-link:hover {
+    gap:15px;
+}
+
+/* WHY US */
+
+.why-us {
+    padding:100px 0;
+    background:var(--navy);
+    color:white;
+}
+
+.why-grid {
+    display:grid;
+    grid-template-columns:.9fr 1.3fr;
+    gap:80px;
+    align-items:center;
+}
+
+.why-us .section-title {
+    color:white;
+}
+
+.why-us .section-description {
+    color:#c9d3e8;
+    margin-bottom:30px;
+}
+
+.why-us .section-label {
+    color:#ff7187;
+}
+
+.why-cards {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+}
+
+.why-card {
+    padding:28px 24px;
+    background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:5px;
+    transition:.3s;
+}
+
+.why-card:hover {
+    background:rgba(255,255,255,.13);
+    transform:translateY(-5px);
+}
+
+.why-card i {
+    color:#ff7187;
+    font-size:25px;
+    margin-bottom:20px;
+}
+
+.why-card h3 {
+    font-size:17px;
+    margin-bottom:10px;
+}
+
+.why-card p {
+    color:#c9d3e8;
+    font-size:13px;
+    line-height:1.8;
+}
+
+/* CONTACT */
+
+.contact-cta {
+    padding:75px 0;
+    background:var(--light);
+}
+
+.cta-box {
+    background:
+    linear-gradient(90deg,rgba(5,20,59,.97),rgba(5,20,59,.88)),
+    url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=85');
+    background-size:cover;
+    background-position:center;
+    padding:65px 70px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+    border-radius:5px;
+    color:white;
+}
+
+.cta-box h2 {
+    font-family:'Montserrat',sans-serif;
+    font-size:clamp(27px,3.5vw,39px);
+    line-height:1.3;
+    margin-bottom:12px;
+}
+
+.cta-box p {
+    color:#d4dbea;
+    font-size:15px;
+    line-height:1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background:#04112f;
+    color:white;
+    padding:70px 0 0;
+}
+
+.footer-grid {
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr 1.2fr;
+    gap:45px;
+    padding-bottom:55px;
+}
+
+.footer-logo {
+    width:195px;
+    height:70px;
+    object-fit:contain;
+    background:white;
+    padding:5px;
+    border-radius:3px;
+    margin-bottom:20px;
+}
+
+.footer-about p,
+.footer-contact p {
+    color:#aebbd5;
+    font-size:13px;
+    line-height:1.9;
+}
+
+.footer-about p {
+    max-width:300px;
+}
+
+.footer-col h3 {
+    font-size:16px;
+    margin-bottom:22px;
+}
+
+.footer-col h3::after {
+    content:"";
+    display:block;
+    width:32px;
+    height:2px;
+    background:var(--red);
+    margin-top:10px;
+}
+
+.footer-col a {
+    display:block;
+    color:#aebbd5;
+    font-size:13px;
+    margin-bottom:14px;
+    transition:.3s;
+}
+
+.footer-col a:hover {
+    color:white;
+    padding-left:5px;
+}
+
+.footer-contact p {
+    margin-bottom:15px;
+}
+
+.footer-contact i {
+    color:#ff647d;
+    margin-right:9px;
+}
+
+.footer-bottom {
+    border-top:1px solid rgba(255,255,255,.1);
+    padding:22px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+    color:#aebbd5;
+    font-size:12px;
+}
+
+.footer-bottom span {
+    color:#ff647d;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+    opacity:0;
+    transform:translateY(25px);
+    transition:opacity .8s ease,transform .8s ease;
+}
+
+.reveal.show {
+    opacity:1;
+    transform:translateY(0);
+}
+
+@keyframes slideUp {
+    from {
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* TABLET */
+
+@media(max-width:1000px) {
+    header {
+        padding:0 5%;
+    }
+
+    .navbar {
+        gap:18px;
+    }
+
+    .navbar a {
+        font-size:13px;
+    }
+
+    .logo img {
+        width:175px;
+    }
+
+    .container {
+        width:90%;
+    }
+
+    .about-grid,
+    .why-grid {
+        gap:40px;
+    }
+
+    .footer-grid {
+        grid-template-columns:1fr 1fr;
+    }
+
+    .project-grid,
+    .product-grid {
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:767px) {
+    header {
+        height:78px;
+        padding:0 6%;
+    }
+
+    .logo img {
+        width:175px;
+        height:65px;
+    }
+
+    .menu-btn {
+        display:block;
+    }
+
+    .navbar {
+        position:absolute;
+        top:78px;
+        left:0;
+        width:100%;
+        background:white;
+        display:none;
+        flex-direction:column;
+        align-items:stretch;
+        padding:12px 7% 25px;
+        gap:0;
+        box-shadow:0 10px 20px rgba(0,0,0,.1);
+    }
+
+    .navbar.active {
+        display:flex;
+    }
+
+    .navbar a {
+        padding:14px 0;
+        border-bottom:1px solid #eee;
+        font-size:14px;
+    }
+
+    .navbar .nav-btn {
+        text-align:center;
+        padding:14px;
+        margin-top:12px;
+    }
+
+    .hero {
+        min-height:580px;
+        background-position:62% center;
+    }
+
+    .hero-content {
+        width:86%;
+    }
+
+    .hero h1 {
+        font-size:43px;
+    }
+
+    .hero p {
+        font-size:14px;
+    }
+
+    .intro-grid {
+        grid-template-columns:1fr;
+    }
+
+    .intro-item {
+        padding:23px 0;
+        border-right:none;
+        border-bottom:1px solid var(--border);
+    }
+
+    .intro-item:last-child {
+        border-bottom:none;
+    }
+
+    .about,
+    .projects,
+    .products,
+    .why-us {
+        padding:70px 0;
+    }
+
+    .about-grid,
+    .why-grid {
+        grid-template-columns:1fr;
+        gap:35px;
+    }
+
+    .about-image img {
+        height:340px;
+    }
+
+    .project-grid,
+    .product-grid {
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .project-card {
+        height:300px;
+    }
+
+    .product-image {
+        height:260px;
+    }
+
+    .why-cards {
+        grid-template-columns:1fr 1fr;
+    }
+
+    .cta-box {
+        padding:40px 25px;
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .footer-grid {
+        grid-template-columns:1fr 1fr;
+        gap:35px 22px;
+    }
+
+    .footer-bottom {
+        flex-direction:column;
+        text-align:center;
+        padding:22px 5%;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media(max-width:450px) {
+    .hero h1 {
+        font-size:37px;
+    }
+
+    .hero-buttons {
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .hero-buttons .btn {
+        width:100%;
+    }
+
+    .section-title {
+        font-size:29px;
+    }
+
+    .about-points,
+    .why-cards,
+    .footer-grid {
+        grid-template-columns:1fr;
+    }
+
+    .cta-box .btn {
+        width:100%;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media(prefers-reduced-motion:reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior:auto!important;
+        animation-duration:.01ms!important;
+        transition-duration:.01ms!important;
+    }
+
+    .reveal {
+        opacity:1;
+        transform:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <a href="#home" class="logo">
+        <img src="images/logo.png" alt="Jubily Industries">
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="nav-btn">Get A Quote <i class="fas fa-arrow-right"></i></a>
+    </nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+
+            <div class="eyebrow">Welcome to Jubily Industries</div>
+
+            <h1>
+                Building Ideas.<br>
+                <span>Creating Excellence.</span>
+            </h1>
+
+            <p>
+                Discover innovative industrial solutions designed
+                to meet modern requirements. We believe in quality,
+                thoughtful planning and creating lasting value
+                through every project.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn btn-primary">
+                    Explore Our Projects
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="#about" class="btn btn-light">
+                    Discover More
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTRO STRIP -->
+
+<section class="intro-strip">
+
+    <div class="container">
+
+        <div class="intro-grid">
+
+            <div class="intro-item reveal">
+                <div class="intro-icon">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <div>
+                    <h3>Innovation Driven</h3>
+                    <p>Fresh thinking and practical solutions.</p>
+                </div>
+            </div>
+
+            <div class="intro-item reveal">
+                <div class="intro-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+                <div>
+                    <h3>Quality Focused</h3>
+                    <p>Attention to detail in every project.</p>
+                </div>
+            </div>
+
+            <div class="intro-item reveal">
+                <div class="intro-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <div>
+                    <h3>Customer First</h3>
+                    <p>Building relationships through collaboration.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-image reveal">
+                <img
+                src="https://i.pinimg.com/736x/e5/64/9c/e5649ccd9f3c242efc2a5e3f0f32b457.jpg"
+                alt="Professional workspace">
+            </div>
+
+            <div class="about-content reveal">
+
+                <div class="section-label">About Jubily Industries</div>
+
+                <h2 class="section-title">
+                    Driven by Ideas.<br>
+                    Defined by Quality.
+                </h2>
+
+                <p class="section-description">
+                    At Jubily Industries, we believe that every great
+                    achievement starts with a clear vision. Our approach
+                    is built around innovation, quality and understanding
+                    the unique requirements of every project.
+                </p>
+
+                <p class="section-description">
+                    We aim to deliver thoughtful solutions through
+                    professional collaboration, careful planning and
+                    a commitment to excellence.
+                </p>
+
+                <div class="about-points">
+
+                    <div class="about-point">
+                        <i class="fas fa-check-circle"></i>
+                        Quality Approach
+                    </div>
+
+                    <div class="about-point">
+                        <i class="fas fa-check-circle"></i>
+                        Professional Support
+                    </div>
+
+                    <div class="about-point">
+                        <i class="fas fa-check-circle"></i>
+                        Innovative Thinking
+                    </div>
+
+                    <div class="about-point">
+                        <i class="fas fa-check-circle"></i>
+                        Customer Focus
+                    </div>
+
+                </div>
+
+                <a href="#contact" class="btn btn-primary">
+                    Connect With Us
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects" id="projects">
+
+    <div class="container">
+
+        <div class="section-header reveal">
+
+            <div class="section-label">Our Portfolio</div>
+
+            <h2 class="section-title">
+                Explore Our Projects
+            </h2>
+
+            <p class="section-description">
+                Discover our work, project developments and industrial
+                solutions through a collection of our featured projects.
+            </p>
+
+        </div>
+
+        <div class="project-grid">
+
+            <article class="project-card reveal">
+
+                <img src="https://jubilyind.com/assets/img/projects/projects0.jpeg"
+                alt="Commercial Building Project">
+
+                <div class="project-overlay">
+                    <span>Industrial Development</span>
+                    <h3>Commercial Infrastructure</h3>
+                    <p>Modern infrastructure and development solutions.</p>
+                </div>
+
+                <div class="project-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+            </article>
+
+            <article class="project-card reveal">
+
+                <img src="https://jubilyind.com/assets/img/projects/projects1.jpeg"
+                alt="Industrial Engineering">
+
+                <div class="project-overlay">
+                    <span>Engineering</span>
+                    <h3>Industrial Engineering</h3>
+                    <p>Engineering-focused industrial project solutions.</p>
+                </div>
+
+                <div class="project-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+            </article>
+
+            <article class="project-card reveal">
+
+                <img src="https://jubilyind.com/assets/img/projects/projects2.jpeg"
+                alt="Factory Project">
+
+                <div class="project-overlay">
+                    <span>Manufacturing</span>
+                    <h3>Manufacturing Facilities</h3>
+                    <p>Modern production and manufacturing environments.</p>
+                </div>
+
+                <div class="project-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+            </article>
+
+            <article class="project-card reveal">
+
+                <img src="https://jubilyind.com/assets/img/projects/projects3.jpeg"
+                alt="Industrial Workshop">
+
+                <div class="project-overlay">
+                    <span>Industrial Operations</span>
+                    <h3>Industrial Workshop</h3>
+                    <p>Professional workshop and operational facilities.</p>
+                </div>
+
+                <div class="project-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+            </article>
+
+            <article class="project-card reveal">
+
+                <img src="https://jubilyind.com/assets/img/projects/projects4.jpeg"
+                alt="Industrial Infrastructure">
+
+                <div class="project-overlay">
+                    <span>Infrastructure</span>
+                    <h3>Infrastructure Development</h3>
+                    <p>Building solutions with a focus on quality.</p>
+                </div>
+
+                <div class="project-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+            </article>
+
+            <article class="project-card reveal">
+
+                <img src="https://jubilyind.com/assets/img/projects/projects5.jpeg"
+                alt="Technical Project">
+
+                <div class="project-overlay">
+                    <span>Technical Solutions</span>
+                    <h3>Technical Development</h3>
+                    <p>Practical technical and industrial solutions.</p>
+                </div>
+
+                <div class="project-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+            </article>
+
+             <article class="project-card reveal">
+
+                <img src="https://jubilyind.com/assets/img/projects/projects8.jpeg"
+                alt="Technical Project">
+
+                <div class="project-overlay">
+                    <span>Technical Solutions</span>
+                    <h3>Technical Development</h3>
+                    <p>Practical technical and industrial solutions.</p>
+                </div>
+
+                <div class="project-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+            </article>
+
+             <article class="project-card reveal">
+
+                <img src="https://jubilyind.com/assets/img/projects/projects7.jpeg"
+                alt="Technical Project">
+
+                <div class="project-overlay">
+                    <span>Technical Solutions</span>
+                    <h3>Technical Development</h3>
+                    <p>Practical technical and industrial solutions.</p>
+                </div>
+
+                <div class="project-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+            </article>
+
+             <article class="project-card reveal">
+
+                <img src="https://jubilyind.com/assets/img/projects/projects6.jpeg"
+                alt="Technical Project">
+
+                <div class="project-overlay">
+                    <span>Technical Solutions</span>
+                    <h3>Technical Development</h3>
+                    <p>Practical technical and industrial solutions.</p>
+                </div>
+
+                <div class="project-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+
+    <div class="container">
+
+        <div class="section-header reveal">
+
+            <div class="section-label">Our Products</div>
+
+            <h2 class="section-title">
+                Quality Products.<br>
+                Reliable Solutions.
+            </h2>
+
+            <p class="section-description">
+                Explore our product range, designed with attention
+                to quality, functionality and performance.
+            </p>
+
+        </div>
+
+        <div class="product-grid">
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+                    <img src="https://jubilyind.com/assets/img/products/profile_composite_panels.jpg"
+                    alt="Industrial Machinery">
+                </div>
+
+                <div class="product-info">
+                    <span>Product Category 01</span>
+                    <h3>Profile Composite Panels</h3>
+                    <p>Industrial machinery and equipment solutions for professional applications.</p>
+                    <a href="#contact" class="product-link">
+                        Enquire Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </article>
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+                    <img src="https://jubilyind.com/assets/img/products/insulated_panel.jpg"
+                    alt="Engineering Components">
+                </div>
+
+                <div class="product-info">
+                    <span>Product Category 02</span>
+                    <h3>Insulated Panels</h3>
+                    <p>Precision-focused components for industrial and engineering requirements.</p>
+                    <a href="#contact" class="product-link">
+                        Enquire Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </article>
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+                    <img src="https://jubilyind.com/assets/img/products/klips_and_normal_roofing_sheets.jpeg"
+                    alt="Manufacturing Equipment">
+                </div>
+
+                <div class="product-info">
+                    <span>Product Category 03</span>
+                    <h3>Klips & Normal Roofing Sheets</h3>
+                    <p>Equipment solutions designed for modern manufacturing environments.</p>
+                    <a href="#contact" class="product-link">
+                        Enquire Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </article>
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+                    <img src="https://jubilyind.com/assets/img/products/decking_sheets.jpg"
+                    alt="Technical Equipment">
+                </div>
+
+                <div class="product-info">
+                    <span>Product Category 04</span>
+                    <h3>Decking Sheets</h3>
+                    <p>Practical equipment for technical and operational applications.</p>
+                    <a href="#contact" class="product-link">
+                        Enquire Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </article>
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+                    <img src="https://jubilyind.com/assets/img/products/c_&_z_purlins.png"
+                    alt="Industrial Tools">
+                </div>
+
+                <div class="product-info">
+                    <span>Product Category 05</span>
+                    <h3>C & Z Purlins</h3>
+                    <p>Reliable tools and equipment for industrial requirements.</p>
+                    <a href="#contact" class="product-link">
+                        Enquire Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </article>
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+                    <img src="https://jubilyind.com/assets/img/products/fasteners.png"
+                    alt="Engineering Solutions">
+                </div>
+
+                <div class="product-info">
+                    <span>Product Category 06</span>
+                    <h3>Fasteners</h3>
+                    <p>Quality-focused engineering products and solutions.</p>
+                    <a href="#contact" class="product-link">
+                        Enquire Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </article>
+
+               <article class="product-card reveal">
+
+                <div class="product-image">
+                    <img src="https://jubilyind.com/assets/img/products/insulations/glass_wool_2.jpeg"
+                    alt="Engineering Solutions">
+                </div>
+
+                <div class="product-info">
+                    <span>Product Category 06</span>
+                    <h3>Insulations</h3>
+                    <p>Quality-focused engineering products and solutions.</p>
+                    <a href="#contact" class="product-link">
+                        Enquire Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </article>
+
+            <article class="product-card reveal">
+
+                <div class="product-image">
+                    <img src="https://jubilyind.com/assets/img/products/sarvinplast.jpg"
+                    alt="Engineering Solutions">
+                </div>
+
+                <div class="product-info">
+                    <span>Product Category 06</span>
+                    <h3>Sarvin Plast</h3>
+                    <p>Quality-focused engineering products and solutions.</p>
+                    <a href="#contact" class="product-link">
+                        Enquire Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="why-us">
+
+    <div class="container">
+
+        <div class="why-grid">
+
+            <div class="why-intro reveal">
+
+                <div class="section-label">Why Choose Jubily</div>
+
+                <h2 class="section-title">
+                    A Better Approach<br>
+                    to Every Project.
+                </h2>
+
+                <p class="section-description">
+                    We believe successful outcomes come from
+                    understanding requirements, making thoughtful
+                    decisions and maintaining a commitment to quality.
+                </p>
+
+                <a href="#contact" class="btn btn-primary">
+                    Talk To Our Team
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="why-cards">
+
+                <div class="why-card reveal">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Innovation Mindset</h3>
+                    <p>We value new ideas and practical thinking when approaching every requirement.</p>
+                </div>
+
+                <div class="why-card reveal">
+                    <i class="fas fa-medal"></i>
+                    <h3>Quality Commitment</h3>
+                    <p>We keep quality and attention to detail at the centre of our approach.</p>
+                </div>
+
+                <div class="why-card reveal">
+                    <i class="fas fa-users"></i>
+                    <h3>Customer Partnership</h3>
+                    <p>We believe good results grow from understanding and collaboration.</p>
+                </div>
+
+                <div class="why-card reveal">
+                    <i class="fas fa-headset"></i>
+                    <h3>Dedicated Support</h3>
+                    <p>Clear communication and professional support throughout the journey.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact-cta" id="contact">
+
+    <div class="container">
+
+        <div class="cta-box reveal">
+
+            <div>
+                <div class="eyebrow">Let's Work Together</div>
+
+                <h2>
+                    Have a Project in Mind?<br>
+                    Let's Make It Happen.
+                </h2>
+
+                <p>
+                    Get in touch with Jubily Industries and
+                    share your requirements with our team.
+                </p>
+            </div>
+
+            <a href="mailto:info@jubilyind.com" class="btn btn-primary">
+                Contact Us
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+
+                <img src="images/logo.png"
+                alt="Jubily Industries Logo"
+                class="footer-logo">
+
+                <p>
+                    Embrace Innovation. We believe in quality,
+                    thoughtful ideas and professional collaboration
+                    to create meaningful outcomes.
+                </p>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#projects">Projects</a>
+                <a href="#products">Products</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>Our Focus</h3>
+
+                <a href="#projects">Project Development</a>
+                <a href="#projects">Industrial Projects</a>
+                <a href="#products">Industrial Products</a>
+                <a href="#products">Technical Products</a>
+
+            </div>
+
+            <div class="footer-col footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <p>
+                    <i class="fas fa-envelope"></i>
+                    info@jubilyind.com
+                </p>
+
+                <p>
+                    <i class="fas fa-globe"></i>
+                    www.jubilyind.com
+                </p>
+
+                <p>
+                    <i class="fas fa-comments"></i>
+                    We would love to hear from you.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 Jubily Industries. All Rights Reserved.</p>
+
+        <p>Designed with <span>♥</span> | Embrace Innovation.</p>
+
+    </div>
+
+</footer>
+
+<script>
+
+/* MOBILE MENU */
+
+const menuBtn = document.getElementById("menuBtn");
+const navbar = document.getElementById("navbar");
+
+menuBtn.addEventListener("click",function() {
+
+    navbar.classList.toggle("active");
+
+    const isOpen = navbar.classList.contains("active");
+
+    menuBtn.setAttribute("aria-expanded",isOpen);
+
+    const icon = menuBtn.querySelector("i");
+
+    icon.classList.toggle("fa-bars",!isOpen);
+    icon.classList.toggle("fa-times",isOpen);
+
+});
+
+/* CLOSE MOBILE MENU */
+
+document.querySelectorAll(".navbar a").forEach(link => {
+
+    link.addEventListener("click",function() {
+
+        navbar.classList.remove("active");
+
+        menuBtn.setAttribute("aria-expanded","false");
+
+        const icon = menuBtn.querySelector("i");
+
+        icon.classList.remove("fa-times");
+        icon.classList.add("fa-bars");
+
+    });
+
+});
+
+/* SCROLL REVEAL */
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting) {
+
+            entry.target.classList.add("show");
+
+            observer.unobserve(entry.target);
+
+        }
+
+    });
+
+},{
+    threshold:0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+/* ACTIVE NAVIGATION */
+
+const sections = document.querySelectorAll(
+    "#home,#about,#projects,#products,#contact"
+);
+
+const navLinks = document.querySelectorAll(".navbar a:not(.nav-btn)");
+
+window.addEventListener("scroll",() => {
+
+    let current = "home";
+
+    sections.forEach(section => {
+
+        const sectionTop = section.offsetTop - 130;
+
+        if(window.scrollY >= sectionTop) {
+            current = section.getAttribute("id");
+        }
+
+    });
+
+    navLinks.forEach(link => {
+
+        link.classList.remove("active");
+
+        if(link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
